@@ -1,0 +1,330 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== FONDO GENERAL ===== */
+body {
+  background: #050505;
+  color: white;
+}
+
+/* ===== NAVBAR CON EFECTO NEÓN ===== */
+header {
+  padding: 15px 40px;
+  background: #020202;
+  box-shadow: 0 0 20px #00aaff55;
+  border-bottom: 2px solid #00aaff;
+}
+
+.text_log {
+  width: 50px;
+  align-content: center;
+  align-items: center;
+  animation-timing-function: cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  filter: drop-shadow(0 0 6px #00aaff);
+}
+
+.logo span {
+  color: #fff;
+  align-items: center;
+  margin-left: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  text-shadow: 0 0 10px #00aaff;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  transition: 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.nav-links a:hover {
+  color: #00c3ff;
+  border-color: #00c3ff;
+  box-shadow: 0 0 10px #00c3ff, 0 0 20px #00c3ff inset;
+}
+
+.activo,
+.btn {
+  background: #00aaff;
+  color: black;
+  font-weight: bold;
+  box-shadow: 0 0 10px #00aaff, 0 0 20px #00aaff inset;
+}
+
+/* ===== PROYECTOS ===== */
+.proyectos {
+  padding: 60px 40px;
+  text-align: center;
+  background: #0b0b12;
+  box-shadow: 0 0 40px #00aaff33 inset;
+}
+
+.proyectos h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: #00c3ff;
+  text-shadow: 0 0 12px #00c3ff;
+}
+
+.subtitulo {
+  color: #ccc;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #0f0f1a;
+  width: 300px;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid #00aaff55;
+  box-shadow: 0 0 20px #00aaff33;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px #00d9ff, 0 0 40px #00d9ff55;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h3 {
+  padding: 15px 0 5px;
+  color: #00d9ff;
+  text-shadow: 0 0 10px #00d9ff;
+}
+
+.card p {
+  color: #ccc;
+  padding-bottom: 15px;
+}
+
+/* ===== EQUIPO ===== */
+.equipo {
+  padding: 60px;
+  background: #05050a;
+  text-align: center;
+  box-shadow: 0 0 40px #00aaff33 inset;
+}
+
+.equipo h1 {
+  color: #00b7ff;
+  margin-bottom: 40px;
+  text-shadow: 0 0 15px #00b7ff;
+}
+
+.team-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.member {
+  background: #0d0d18;
+  padding: 20px;
+  border-radius: 15px;
+  width: 220px;
+  text-align: center;
+  border: 1px solid #00aaff55;
+  box-shadow: 0 0 20px #00aaff33;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.member:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 0 25px #00c3ff;
+}
+
+.member img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #00c3ff;
+  box-shadow: 0 0 15px #00c3ff;
+}
+
+.member p {
+  color: #bbb;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #010101;
+  color: #00aaff;
+  padding: 20px;
+  text-align: center;
+  text-shadow: 0 0 10px #00aaff;
+  border-top: 1px solid #00aaff;
+}
+/* ============================
+   RESPONSIVE DESIGN
+============================ */
+
+/* ----- Tablets (≤ 992px) ----- */
+@media (max-width: 992px) {
+
+  header {
+    padding: 15px 20px;
+  }
+
+  .nav-links {
+    gap: 10px;
+  }
+
+  .proyectos {
+    padding: 40px 20px;
+  }
+
+  .equipo {
+    padding: 40px 20px;
+  }
+}
+
+/* ----- Móviles medianos (≤ 768px) ----- */
+@media (max-width: 768px) {
+
+  /* NAVBAR pasa a columna */
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-links a {
+    padding: 6px 12px;
+  }
+
+  .proyectos h1 {
+    font-size: 28px;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+    max-width: 350px;
+  }
+
+  .team-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .member {
+    width: 80%;
+    max-width: 260px;
+  }
+}
+
+/* ----- Móviles pequeños (≤ 480px) ----- */
+@media (max-width: 480px) {
+
+  .logo span {
+    font-size: 16px;
+  }
+
+  .nav-links {
+    gap: 5px;
+  }
+
+  .proyectos h1 {
+    font-size: 22px;
+  }
+
+  .subtitulo {
+    font-size: 14px;
+  }
+
+  .member img {
+    width: 100px;
+    height: 100px;
+  }
+
+  footer {
+    font-size: 14px;
+  }
+}
+/* ===== MENÚ HAMBURGUESA RESPONSIVE ===== */
+
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #00c3ff;
+  text-shadow: 0 0 10px #00c3ff;
+}
+
+/* ===== Móviles ===== */
+@media (max-width: 768px) {
+ .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .menu-toggle {
+    display: block;
+  }
+  .hamburger {
+    display: flex;
+  }
+
+   .nav-links {
+    position: absolute;
+    top: 80px;
+    right: 0;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    background: #020202;
+    border-top: 1px solid #00aaff55;
+    padding: 20px 0;
+    gap: 15px;
+    display: none;
+  }
+
+  /* Cuando esté activo */
+  .nav-links.active {
+    display: flex;
+  }
+}

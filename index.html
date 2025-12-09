@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Blue_Tech</title>
+  <link rel="stylesheet" href="stylos.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+
+<body>
+
+  <!-- ======= NAVBAR ======= -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+       <img src="logo.png" alt="logo" width="20">
+       <span>Blue_Tech</span>
+     </div>
+
+  <!-- Botón hamburguesa -->
+  <div class="menu-toggle" id="menu-toggle">
+    ☰
+  </div>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a class="activo" href="#">Inicio</a></li>
+    <li><a href="#">Servicios</a></li>
+    <li><a href="#">Portafolio</a></li>
+    <li><a href="#">Equipo</a></li>
+    <li><a href="#">Blog</a></li>
+    <li><a class="btn" href="#">Contactar</a></li>
+  </ul>
+</nav>
+  </header>
+
+  <!-- ======= HERO ======= -->
+  <section class="proyectos">
+    <h1>Innovación que Transforma Empresas</h1>
+    <p class="subtitulo">Desarrollamos soluciones tecnológicas inteligentes para potenciar tu negocio.</p>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="https://www.cimec.es/wp-content/uploads/2021/06/lifetime-value-calcularlo-1000x563.jpg" alt="Proyecto 1">
+        <h3>Desarrollo Web Avanzado</h3>
+        <p>Construimos plataformas modernas, rápidas y seguras para empresas.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://dima.com.bo/storage/images/categorias/c96kENZCfHWn94my3oH1ZrIACAbfYw058IdLOTWF.png" alt="Proyecto 2">
+        <h3>Soluciones Empresariales</h3>
+        <p>Automatización y sistemas administrativos diseñados para optimizar procesos.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Proyecto 3">
+        <h3>Aplicaciones Móviles</h3>
+        <p>Apps innovadoras para mejorar la experiencia de clientes y colaboradores.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======= EQUIPO ======= -->
+  <section class="equipo">
+    <h1>Conoce a Nuestro Equipo</h1>
+
+    <div class="team-container">
+
+      <div class="member">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="">
+        <h3>Andrés Ramírez</h3>
+        <p>Director de Tecnología (CTO)</p>
+      </div>
+
+      <div class="member">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="">
+        <h3>Sofía Martínez</h3>
+        <p>Diseñadora UX/UI</p>
+      </div>
+
+      <div class="member">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="">
+        <p>Ingeniero de Software</p>
+        <p>Diseñador Web</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer>
+    <p>© 2025 BlueTech Solutions - Innovación sin límites</p>
+  </footer>
+  <script>
+  const toggle = document.getElementById('menu-toggle');
+  const navLinks = document.getElementById('nav-links');
+
+  toggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+</script>
+
+
+</body>
+</html>
